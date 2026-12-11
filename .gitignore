@@ -1,0 +1,16 @@
+# Katalon generated files
+.gradle/
+bin/
+build/
+Libs/
+Reports/
+output/
+.cache/
+.classpath
+.project
+
+# Logs, OS and Office temporary files
+*.log
+.DS_Store
+Thumbs.db
+~$*
